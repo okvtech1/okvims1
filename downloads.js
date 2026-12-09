@@ -4,8 +4,8 @@
    https://drive.google.com/file/d/1AbCdEfGhIjKlMnOp/view  ->  ID = 1AbCdEfGhIjKlMnOp
    Leave a value starting with PASTE_ until the file is ready: the old link (if any) is used then. */
 window.OKV_DL_IDS = {
-  windows:       '1pWOsWi_oultUQltn1--_Z1Yuf-IS46mx',
-  mac:           '1pWOsWi_oultUQltn1--_Z1Yuf-IS46mx',
+  windows:       '1gs-Sv9yZ1QVyDBA25SDTIxhzsdnjClDv',
+  mac:           '1gs-Sv9yZ1QVyDBA25SDTIxhzsdnjClDv',
   mac_arm:       'PASTE_GDRIVE_ID_MAC_ARM_INSTALLER',
   mac_intel:     'PASTE_GDRIVE_ID_MAC_INTEL_INSTALLER',
   manual_admin:  'PASTE_GDRIVE_ID_MANUAL_ADMIN',
